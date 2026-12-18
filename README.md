@@ -97,13 +97,3 @@ shopnest/
 
 There are 38 automated tests written with Jest and React Testing Library. They cover the product list, filters, cart actions, coupons, login, protected routes and checkout validation.
 
-## Screenshots
-
-The `screenshots/` folder has images of the home page, catalogue, product page, cart, login, each checkout step, the order confirmation and the mobile layout.
-
-## Possible improvements
-
-- A real backend for users and orders
-- Real payment gateway
-- Wishlist
-- Product reviews written by users
