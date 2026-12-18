@@ -62,7 +62,6 @@ shopnest/
 │   │   └── api.js
 │   ├── utils/
 │   └── styles/
-├── screenshots/
 ├── package.json
 └── README.md
 ```
